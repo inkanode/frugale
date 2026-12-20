@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/frugal-mark-amber.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="brand/frugal-mark-reverse.svg">
     <img src="brand/frugal-mark.svg" alt="Frugale logo" width="96">
   </picture>
 </p>
