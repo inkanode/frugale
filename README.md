@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/frugal-lockup-reverse.svg">
-    <img src="brand/frugal-lockup.svg" alt="Frugale" width="300">
+    <source media="(prefers-color-scheme: dark)" srcset="brand/frugale-lockup-reverse.svg">
+    <img src="brand/frugale-lockup.svg" alt="Frugale" width="300">
   </picture>
 </p>
 
