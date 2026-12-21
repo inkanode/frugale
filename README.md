@@ -33,7 +33,7 @@ A low-token working mode for Claude Code. Type `/frugale` once and it stays on f
   <img src="brand/deck-lockup.svg" alt="Frugale Deck" width="240">
 </picture>
 
-An open-source Windows desktop client that wraps the official Claude Code CLI. It adds session history, attachments, voice, several accounts, usage limits and automatic handoffs with Frugale. In development. MIT license.
+An open-source Windows desktop client that wraps the official Claude Code CLI. It adds session history, attachments, voice, several accounts, usage limits and automatic handoffs with Frugale. Version 0.1.0 has a Windows installer in [Releases](https://github.com/frugale/deck/releases). MIT license.
 
 **[github.com/frugale/deck](https://github.com/frugale/deck)**
 
