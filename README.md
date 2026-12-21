@@ -20,13 +20,16 @@ Frugale was InkaNode's first product and is still its main one. This repository 
 
 ## Products
 
-### Frugale
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/frugale-lockup-reverse.svg">
+  <img src="brand/frugale-lockup.svg" alt="Frugale" width="240">
+</picture>
 
 A low-token working mode for Claude Code. Type `/frugale` once and it stays on for the session: it keeps the context small, makes fewer calls and keeps replies short. On Opus it can hand larger changes to other accounts you own, so your main account's limits last longer. MIT license.
 
 **[github.com/frugale/plugin](https://github.com/frugale/plugin)**
 
-### Frugale Deck
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="brand/deck-lockup-reverse.svg">
